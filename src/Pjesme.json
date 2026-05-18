@@ -1,0 +1,185 @@
+[
+    {
+        "songID": 1,
+        "title": "Respect",
+        "artist": "Aretha Franklin",
+        "lengthh": "2:29",
+        "album": "I Never Loved a Man The Way I Love You",
+        "cover": "/covers/001.png",
+        "genre": "Soul"
+    },
+    {
+        "songID": 2,
+        "title": "Fight the Power",
+        "artist": "Public Enemy",
+        "lengthh": "4:42",
+        "album": "Fear of a Black Planet",
+        "cover": "/covers/002.png",
+        "genre": "Hip hop"
+    },
+    {
+        "songID": 3,
+        "title": "A Change Is Gonna Come",
+        "artist": "Sam Cooke",
+        "lengthh": "3:11",
+        "album": "Ain't That Good News",
+        "cover": "/covers/003.png",
+        "genre": "Soul"
+    },
+    {
+        "songID": 4,
+        "title": "Like a Rolling Stone",
+        "artist": "Bob Dylan",
+        "lengthh": "6:13",
+        "album": "Highway 61 Revisited",
+        "cover": "/covers/004.png",
+        "genre": "Rock"
+    },
+    {
+        "songID": 5,
+        "title": "Smells Like Teen Spirit",
+        "artist": "Nirvana",
+        "lengthh": "5:01",
+        "album": "Nevermind",
+        "cover": "/covers/005.png",
+        "genre": "Rock"
+    },
+    {
+        "songID": 6,
+        "title": "What's Going On",
+        "artist": "Marvin Gaye",
+        "lengthh": "3:53",
+        "album": "What's Going On",
+        "cover": "/covers/006.png",
+        "genre": "Soul"
+    },
+    {
+        "songID": 7,
+        "title": "Strawberry Fields Forever",
+        "artist": "The Beatles",
+        "lengthh": "4:07",
+        "album": "None (released only as a single)",
+        "cover": "/covers/007.png",
+        "genre": "Pop"
+    },
+    {
+        "songID": 8,
+        "title": "Get Ur Freak On",
+        "artist": "Missy Elliot",
+        "lengthh": "3:56",
+        "album": "Miss E... So Addictive",
+        "cover": "/covers/008.png",
+        "genre": "Hip hop"
+    },
+    {
+        "songID": 9,
+        "title": "Dreams",
+        "artist": "Fleetwood Mac",
+        "lengthh": "4:18",
+        "album": "Rumors",
+        "cover": "/covers/009.png",
+        "genre": "Rock"
+    },
+    {
+        "songID": 10,
+        "title": "Hey Ya!",
+        "artist": "Outkast",
+        "lengthh": "3:55",
+        "album": "Speakerboxxx/The Love Below",
+        "cover": "/covers/010.png",
+        "genre": "Pop"
+    },
+    {
+        "songID": 11,
+        "title": "God Only Knows",
+        "artist": "The Beach Boys",
+        "lengthh": "2:55",
+        "album": "Pet Sounds",
+        "cover": "/covers/011.png",
+        "genre": "Rock"
+    },
+    {
+        "songID": 12,
+        "title": "Superstition",
+        "artist": "Stevie Wonder",
+        "lengthh": "4:26",
+        "album": "Talking Book",
+        "cover": "/covers/012.png",
+        "genre": "Pop"
+    },
+    {
+        "songID": 13,
+        "title": "Gimme Shelter",
+        "artist": "The Rolling Stones",
+        "lengthh": "4:37",
+        "album": "Let it Bleed",
+        "cover": "/covers/013.png",
+        "genre": "Rock"
+    },
+    {
+        "songID": 14,
+        "title": "Waterloo Sunset",
+        "artist": "The Kinks",
+        "lengthh": "3:16",
+        "album": "Something Else by the Kinks",
+        "cover": "/covers/014.png",
+        "genre": "Pop"
+    },
+    {
+        "songID": 15,
+        "title": "I Want to Hold Your Hand",
+        "artist": "The Beatles",
+        "lengthh": "2:24",
+        "album": "None (released only as a single)",
+        "cover": "/covers/015.png",
+        "genre": "Pop"
+    },
+    {
+        "songID": 16,
+        "title": "Crazy in Love",
+        "artist": "Beyonce (feat Jay-Z)",
+        "lengthh": "3:56",
+        "album": "Dangerously in Love",
+        "cover": "/covers/016.png",
+        "genre": "Pop"
+    },
+    {
+        "songID": 17,
+        "title": "Bohemian Rhapsody",
+        "artist": "Queen",
+        "lengthh": "5:55",
+        "album": "A Night At the Opera",
+        "cover": "/covers/017.png",
+        "genre": "Rock"
+    },
+    {
+        "songID": 18,
+        "title": "Purple Rain",
+        "artist": "Prince and the Revolution",
+        "lengthh": "8:41",
+        "album": "Purple Rain",
+        "cover": "/covers/018.png",
+        "genre": "Soul"
+    },
+    {
+        "songID": 19,
+        "title": "Imagine",
+        "artist": "John Lennon",
+        "lengthh": "3:03",
+        "album": "Imagine",
+        "cover": "/covers/019.png",
+        "genre": "Rock"
+    },
+    {
+        "songID": 20,
+        "title": "Dancing on My Own",
+        "artist": "Robyn",
+        "lengthh": "4:49",
+        "album": "Body Talk Pt. 1",
+        "cover": "/covers/020.png",
+        "genre": "Pop"
+    }
+
+
+
+]
